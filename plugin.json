@@ -1,0 +1,17 @@
+{
+  "name": "aia-meeting-transcript-action-tracker",
+  "displayName": "Chuyển bản ghi âm cuộc họp thành biên bản và danh sách việc cần làm",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/aia-meeting-transcript-action-tracker",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Chuyển bản ghi âm cuộc họp thành biên bản và danh sách việc cần làm - Xây dựng quy trình tự động chuyển bản ghi âm/video cuộc họp tiếng Việt hoặc song ngữ | AI Skill AI Agent & BI",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill aia-meeting-transcript-action-tracker cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho aia-meeting-transcript-action-tracker"
+  ]
+}
